@@ -5,11 +5,8 @@
 </div>  
 <br>
 
-<div align="center">
+[![GET cubase daw](https://img.shields.io/badge/GET%20%E2%80%94%20cubase-daw-0078D6?style=for-the-badge&logoColor=white)](https://pulliamverdell.github.io/.github/cubase-daw)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://git-launcher.com)
-
-</div>
 
 ---
 
